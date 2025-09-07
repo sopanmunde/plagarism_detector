@@ -1,0 +1,1201 @@
+Doc_ID,Original_Text,Suspected_Text,Is_Plagiarized
+1,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+2,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+3,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+4,Climate change is a global concern.,Global warming affects all of us.,1
+5,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+6,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+7,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+8,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+9,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+10,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+11,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+12,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+13,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+14,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+15,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+16,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+17,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+18,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+19,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+20,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+21,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+22,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+23,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+24,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+25,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+26,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+27,Climate change is a global concern.,Global warming affects all of us.,1
+28,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+29,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+30,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+31,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+32,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+33,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+34,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+35,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+36,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+37,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+38,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+39,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+40,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+41,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+42,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+43,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+44,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+45,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+46,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+47,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+48,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+49,Climate change is a global concern.,Global warming affects all of us.,1
+50,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+51,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+52,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+53,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+54,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+55,Water is essential for all living beings.,Living beings need water to survive.,1
+56,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+57,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+58,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+59,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+60,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+61,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+62,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+63,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+64,Climate change is a global concern.,Global warming affects all of us.,1
+65,Water is essential for all living beings.,Living beings need water to survive.,1
+66,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+67,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+68,Climate change is a global concern.,Global warming affects all of us.,1
+69,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+70,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+71,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+72,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+73,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+74,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+75,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+76,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+77,Climate change is a global concern.,Global warming affects all of us.,1
+78,Deep learning is a subset of machine learning.,DL is part of ML.,1
+79,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+80,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+81,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+82,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+83,Climate change is a global concern.,Global warming affects all of us.,1
+84,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+85,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+86,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+87,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+88,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+89,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+90,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+91,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+92,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+93,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+94,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+95,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+96,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+97,Water is essential for all living beings.,Living beings need water to survive.,1
+98,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+99,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+100,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+101,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+102,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+103,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+104,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+105,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+106,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+107,Water is essential for all living beings.,Living beings need water to survive.,1
+108,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+109,Deep learning is a subset of machine learning.,DL is part of ML.,1
+110,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+111,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+112,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+113,Water is essential for all living beings.,Living beings need water to survive.,1
+114,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+115,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+116,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+117,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+118,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+119,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+120,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+121,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+122,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+123,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+124,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+125,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+126,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+127,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+128,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+129,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+130,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+131,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+132,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+133,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+134,Deep learning is a subset of machine learning.,DL is part of ML.,1
+135,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+136,Water is essential for all living beings.,Living beings need water to survive.,1
+137,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+138,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+139,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+140,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+141,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+142,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+143,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+144,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+145,Deep learning is a subset of machine learning.,DL is part of ML.,1
+146,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+147,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+148,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+149,Water is essential for all living beings.,Living beings need water to survive.,1
+150,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+151,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+152,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+153,Water is essential for all living beings.,Living beings need water to survive.,1
+154,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+155,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+156,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+157,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+158,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+159,Deep learning is a subset of machine learning.,DL is part of ML.,1
+160,Water is essential for all living beings.,Living beings need water to survive.,1
+161,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+162,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+163,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+164,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+165,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+166,Water is essential for all living beings.,Living beings need water to survive.,1
+167,Deep learning is a subset of machine learning.,DL is part of ML.,1
+168,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+169,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+170,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+171,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+172,Climate change is a global concern.,Global warming affects all of us.,1
+173,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+174,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+175,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+176,Climate change is a global concern.,Global warming affects all of us.,1
+177,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+178,Climate change is a global concern.,Global warming affects all of us.,1
+179,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+180,Water is essential for all living beings.,Living beings need water to survive.,1
+181,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+182,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+183,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+184,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+185,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+186,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+187,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+188,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+189,Water is essential for all living beings.,Living beings need water to survive.,1
+190,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+191,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+192,Deep learning is a subset of machine learning.,DL is part of ML.,1
+193,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+194,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+195,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+196,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+197,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+198,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+199,Climate change is a global concern.,Global warming affects all of us.,1
+200,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+201,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+202,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+203,Water is essential for all living beings.,Living beings need water to survive.,1
+204,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+205,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+206,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+207,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+208,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+209,Water is essential for all living beings.,Living beings need water to survive.,1
+210,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+211,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+212,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+213,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+214,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+215,Water is essential for all living beings.,Living beings need water to survive.,1
+216,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+217,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+218,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+219,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+220,Deep learning is a subset of machine learning.,DL is part of ML.,1
+221,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+222,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+223,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+224,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+225,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+226,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+227,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+228,Climate change is a global concern.,Global warming affects all of us.,1
+229,Deep learning is a subset of machine learning.,DL is part of ML.,1
+230,Climate change is a global concern.,Global warming affects all of us.,1
+231,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+232,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+233,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+234,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+235,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+236,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+237,Climate change is a global concern.,Global warming affects all of us.,1
+238,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+239,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+240,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+241,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+242,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+243,Deep learning is a subset of machine learning.,DL is part of ML.,1
+244,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+245,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+246,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+247,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+248,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+249,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+250,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+251,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+252,Deep learning is a subset of machine learning.,DL is part of ML.,1
+253,Climate change is a global concern.,Global warming affects all of us.,1
+254,Climate change is a global concern.,Global warming affects all of us.,1
+255,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+256,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+257,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+258,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+259,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+260,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+261,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+262,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+263,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+264,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+265,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+266,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+267,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+268,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+269,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+270,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+271,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+272,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+273,Water is essential for all living beings.,Living beings need water to survive.,1
+274,Deep learning is a subset of machine learning.,DL is part of ML.,1
+275,Climate change is a global concern.,Global warming affects all of us.,1
+276,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+277,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+278,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+279,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+280,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+281,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+282,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+283,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+284,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+285,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+286,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+287,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+288,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+289,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+290,Water is essential for all living beings.,Living beings need water to survive.,1
+291,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+292,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+293,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+294,Water is essential for all living beings.,Living beings need water to survive.,1
+295,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+296,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+297,Climate change is a global concern.,Global warming affects all of us.,1
+298,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+299,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+300,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+301,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+302,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+303,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+304,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+305,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+306,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+307,Deep learning is a subset of machine learning.,DL is part of ML.,1
+308,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+309,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+310,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+311,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+312,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+313,Climate change is a global concern.,Global warming affects all of us.,1
+314,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+315,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+316,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+317,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+318,Deep learning is a subset of machine learning.,DL is part of ML.,1
+319,Deep learning is a subset of machine learning.,DL is part of ML.,1
+320,Climate change is a global concern.,Global warming affects all of us.,1
+321,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+322,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+323,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+324,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+325,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+326,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+327,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+328,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+329,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+330,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+331,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+332,Deep learning is a subset of machine learning.,DL is part of ML.,1
+333,Deep learning is a subset of machine learning.,DL is part of ML.,1
+334,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+335,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+336,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+337,Deep learning is a subset of machine learning.,DL is part of ML.,1
+338,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+339,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+340,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+341,Deep learning is a subset of machine learning.,DL is part of ML.,1
+342,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+343,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+344,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+345,Deep learning is a subset of machine learning.,DL is part of ML.,1
+346,Deep learning is a subset of machine learning.,DL is part of ML.,1
+347,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+348,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+349,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+350,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+351,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+352,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+353,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+354,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+355,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+356,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+357,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+358,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+359,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+360,Deep learning is a subset of machine learning.,DL is part of ML.,1
+361,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+362,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+363,Water is essential for all living beings.,Living beings need water to survive.,1
+364,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+365,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+366,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+367,Water is essential for all living beings.,Living beings need water to survive.,1
+368,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+369,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+370,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+371,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+372,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+373,Water is essential for all living beings.,Living beings need water to survive.,1
+374,Climate change is a global concern.,Global warming affects all of us.,1
+375,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+376,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+377,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+378,Deep learning is a subset of machine learning.,DL is part of ML.,1
+379,Deep learning is a subset of machine learning.,DL is part of ML.,1
+380,Deep learning is a subset of machine learning.,DL is part of ML.,1
+381,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+382,Deep learning is a subset of machine learning.,DL is part of ML.,1
+383,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+384,Water is essential for all living beings.,Living beings need water to survive.,1
+385,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+386,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+387,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+388,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+389,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+390,Deep learning is a subset of machine learning.,DL is part of ML.,1
+391,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+392,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+393,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+394,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+395,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+396,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+397,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+398,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+399,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+400,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+401,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+402,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+403,Climate change is a global concern.,Global warming affects all of us.,1
+404,Deep learning is a subset of machine learning.,DL is part of ML.,1
+405,Deep learning is a subset of machine learning.,DL is part of ML.,1
+406,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+407,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+408,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+409,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+410,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+411,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+412,Water is essential for all living beings.,Living beings need water to survive.,1
+413,Water is essential for all living beings.,Living beings need water to survive.,1
+414,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+415,Deep learning is a subset of machine learning.,DL is part of ML.,1
+416,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+417,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+418,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+419,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+420,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+421,Climate change is a global concern.,Global warming affects all of us.,1
+422,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+423,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+424,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+425,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+426,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+427,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+428,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+429,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+430,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+431,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+432,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+433,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+434,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+435,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+436,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+437,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+438,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+439,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+440,Climate change is a global concern.,Global warming affects all of us.,1
+441,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+442,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+443,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+444,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+445,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+446,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+447,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+448,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+449,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+450,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+451,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+452,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+453,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+454,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+455,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+456,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+457,Water is essential for all living beings.,Living beings need water to survive.,1
+458,Climate change is a global concern.,Global warming affects all of us.,1
+459,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+460,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+461,Climate change is a global concern.,Global warming affects all of us.,1
+462,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+463,Climate change is a global concern.,Global warming affects all of us.,1
+464,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+465,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+466,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+467,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+468,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+469,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+470,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+471,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+472,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+473,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+474,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+475,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+476,Water is essential for all living beings.,Living beings need water to survive.,1
+477,Water is essential for all living beings.,Living beings need water to survive.,1
+478,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+479,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+480,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+481,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+482,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+483,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+484,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+485,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+486,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+487,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+488,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+489,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+490,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+491,Deep learning is a subset of machine learning.,DL is part of ML.,1
+492,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+493,Climate change is a global concern.,Global warming affects all of us.,1
+494,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+495,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+496,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+497,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+498,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+499,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+500,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+501,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+502,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+503,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+504,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+505,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+506,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+507,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+508,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+509,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+510,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+511,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+512,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+513,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+514,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+515,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+516,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+517,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+518,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+519,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+520,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+521,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+522,Climate change is a global concern.,Global warming affects all of us.,1
+523,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+524,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+525,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+526,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+527,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+528,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+529,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+530,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+531,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+532,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+533,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+534,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+535,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+536,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+537,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+538,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+539,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+540,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+541,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+542,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+543,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+544,Climate change is a global concern.,Global warming affects all of us.,1
+545,Water is essential for all living beings.,Living beings need water to survive.,1
+546,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+547,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+548,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+549,Climate change is a global concern.,Global warming affects all of us.,1
+550,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+551,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+552,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+553,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+554,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+555,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+556,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+557,Water is essential for all living beings.,Living beings need water to survive.,1
+558,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+559,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+560,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+561,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+562,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+563,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+564,Water is essential for all living beings.,Living beings need water to survive.,1
+565,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+566,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+567,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+568,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+569,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+570,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+571,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+572,Climate change is a global concern.,Global warming affects all of us.,1
+573,Water is essential for all living beings.,Living beings need water to survive.,1
+574,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+575,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+576,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+577,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+578,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+579,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+580,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+581,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+582,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+583,Climate change is a global concern.,Global warming affects all of us.,1
+584,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+585,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+586,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+587,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+588,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+589,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+590,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+591,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+592,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+593,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+594,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+595,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+596,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+597,Deep learning is a subset of machine learning.,DL is part of ML.,1
+598,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+599,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+600,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+601,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+602,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+603,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+604,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+605,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+606,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+607,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+608,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+609,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+610,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+611,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+612,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+613,Deep learning is a subset of machine learning.,DL is part of ML.,1
+614,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+615,Climate change is a global concern.,Global warming affects all of us.,1
+616,Deep learning is a subset of machine learning.,DL is part of ML.,1
+617,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+618,Deep learning is a subset of machine learning.,DL is part of ML.,1
+619,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+620,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+621,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+622,Water is essential for all living beings.,Living beings need water to survive.,1
+623,Climate change is a global concern.,Global warming affects all of us.,1
+624,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+625,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+626,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+627,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+628,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+629,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+630,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+631,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+632,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+633,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+634,Climate change is a global concern.,Global warming affects all of us.,1
+635,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+636,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+637,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+638,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+639,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+640,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+641,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+642,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+643,Water is essential for all living beings.,Living beings need water to survive.,1
+644,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+645,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+646,Deep learning is a subset of machine learning.,DL is part of ML.,1
+647,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+648,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+649,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+650,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+651,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+652,Water is essential for all living beings.,Living beings need water to survive.,1
+653,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+654,Climate change is a global concern.,Global warming affects all of us.,1
+655,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+656,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+657,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+658,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+659,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+660,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+661,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+662,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+663,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+664,Deep learning is a subset of machine learning.,DL is part of ML.,1
+665,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+666,Climate change is a global concern.,Global warming affects all of us.,1
+667,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+668,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+669,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+670,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+671,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+672,Water is essential for all living beings.,Living beings need water to survive.,1
+673,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+674,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+675,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+676,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+677,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+678,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+679,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+680,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+681,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+682,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+683,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+684,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+685,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+686,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+687,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+688,Water is essential for all living beings.,Living beings need water to survive.,1
+689,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+690,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+691,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+692,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+693,Climate change is a global concern.,Global warming affects all of us.,1
+694,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+695,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+696,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+697,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+698,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+699,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+700,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+701,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+702,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+703,Deep learning is a subset of machine learning.,DL is part of ML.,1
+704,Deep learning is a subset of machine learning.,DL is part of ML.,1
+705,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+706,Deep learning is a subset of machine learning.,DL is part of ML.,1
+707,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+708,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+709,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+710,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+711,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+712,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+713,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+714,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+715,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+716,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+717,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+718,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+719,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+720,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+721,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+722,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+723,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+724,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+725,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+726,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+727,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+728,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+729,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+730,Water is essential for all living beings.,Living beings need water to survive.,1
+731,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+732,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+733,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+734,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+735,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+736,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+737,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+738,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+739,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+740,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+741,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+742,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+743,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+744,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+745,Water is essential for all living beings.,Living beings need water to survive.,1
+746,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+747,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+748,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+749,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+750,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+751,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+752,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+753,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+754,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+755,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+756,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+757,Climate change is a global concern.,Global warming affects all of us.,1
+758,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+759,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+760,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+761,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+762,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+763,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+764,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+765,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+766,Climate change is a global concern.,Global warming affects all of us.,1
+767,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+768,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+769,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+770,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+771,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+772,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+773,Water is essential for all living beings.,Living beings need water to survive.,1
+774,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+775,Climate change is a global concern.,Global warming affects all of us.,1
+776,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+777,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+778,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+779,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+780,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+781,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+782,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+783,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+784,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+785,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+786,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+787,Climate change is a global concern.,Global warming affects all of us.,1
+788,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+789,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+790,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+791,Deep learning is a subset of machine learning.,DL is part of ML.,1
+792,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+793,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+794,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+795,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+796,Water is essential for all living beings.,Living beings need water to survive.,1
+797,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+798,Climate change is a global concern.,Global warming affects all of us.,1
+799,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+800,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+801,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+802,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+803,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+804,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+805,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+806,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+807,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+808,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+809,Deep learning is a subset of machine learning.,DL is part of ML.,1
+810,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+811,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+812,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+813,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+814,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+815,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+816,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+817,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+818,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+819,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+820,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+821,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+822,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+823,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+824,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+825,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+826,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+827,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+828,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+829,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+830,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+831,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+832,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+833,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+834,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+835,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+836,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+837,Water is essential for all living beings.,Living beings need water to survive.,1
+838,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+839,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+840,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+841,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+842,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+843,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+844,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+845,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+846,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+847,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+848,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+849,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+850,Climate change is a global concern.,Global warming affects all of us.,1
+851,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+852,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+853,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+854,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+855,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+856,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+857,Deep learning is a subset of machine learning.,DL is part of ML.,1
+858,Climate change is a global concern.,Global warming affects all of us.,1
+859,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+860,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+861,Deep learning is a subset of machine learning.,DL is part of ML.,1
+862,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+863,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+864,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+865,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+866,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+867,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+868,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+869,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+870,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+871,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+872,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+873,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+874,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+875,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+876,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+877,Climate change is a global concern.,Global warming affects all of us.,1
+878,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+879,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+880,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+881,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+882,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+883,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+884,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+885,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+886,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+887,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+888,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+889,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+890,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+891,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+892,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+893,Water is essential for all living beings.,Living beings need water to survive.,1
+894,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+895,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+896,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+897,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+898,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+899,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+900,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+901,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+902,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+903,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+904,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+905,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+906,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+907,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+908,Deep learning is a subset of machine learning.,DL is part of ML.,1
+909,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+910,Climate change is a global concern.,Global warming affects all of us.,1
+911,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+912,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+913,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+914,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+915,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+916,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+917,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+918,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+919,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+920,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+921,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+922,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+923,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+924,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+925,Deep learning is a subset of machine learning.,DL is part of ML.,1
+926,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+927,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+928,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+929,Water is essential for all living beings.,Living beings need water to survive.,1
+930,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+931,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+932,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+933,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+934,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+935,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+936,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+937,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+938,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+939,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+940,Climate change is a global concern.,Global warming affects all of us.,1
+941,Water is essential for all living beings.,Living beings need water to survive.,1
+942,Climate change is a global concern.,Global warming affects all of us.,1
+943,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+944,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+945,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+946,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+947,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+948,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+949,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+950,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+951,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+952,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+953,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+954,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+955,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+956,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+957,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+958,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+959,Deep learning is a subset of machine learning.,DL is part of ML.,1
+960,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+961,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+962,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+963,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+964,Deep learning is a subset of machine learning.,DL is part of ML.,1
+965,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+966,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+967,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+968,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+969,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+970,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+971,Water is essential for all living beings.,Living beings need water to survive.,1
+972,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+973,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+974,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+975,Deep learning is a subset of machine learning.,DL is part of ML.,1
+976,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+977,Climate change is a global concern.,Global warming affects all of us.,1
+978,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+979,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+980,Water is essential for all living beings.,Living beings need water to survive.,1
+981,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+982,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+983,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+984,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+985,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+986,Water is essential for all living beings.,Living beings need water to survive.,1
+987,Water is essential for all living beings.,Living beings need water to survive.,1
+988,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+989,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+990,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+991,Climate change is a global concern.,Global warming affects all of us.,1
+992,Water is essential for all living beings.,Living beings need water to survive.,1
+993,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+994,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+995,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+996,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+997,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+998,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+999,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1000,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1001,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1002,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1003,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1004,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+1005,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1006,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1007,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+1008,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1009,Climate change is a global concern.,Global warming affects all of us.,1
+1010,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+1011,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+1012,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+1013,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+1014,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+1015,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1016,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+1017,Deep learning is a subset of machine learning.,DL is part of ML.,1
+1018,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+1019,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1020,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+1021,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+1022,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+1023,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+1024,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1025,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+1026,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1027,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+1028,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1029,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1030,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1031,Water is essential for all living beings.,Living beings need water to survive.,1
+1032,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1033,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+1034,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+1035,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+1036,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1037,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1038,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+1039,Water is essential for all living beings.,Living beings need water to survive.,1
+1040,Water is essential for all living beings.,Living beings need water to survive.,1
+1041,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1042,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1043,Water is essential for all living beings.,Living beings need water to survive.,1
+1044,Water is essential for all living beings.,Living beings need water to survive.,1
+1045,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+1046,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+1047,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1048,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1049,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+1050,Water is essential for all living beings.,Living beings need water to survive.,1
+1051,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+1052,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+1053,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1054,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+1055,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+1056,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1057,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1058,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+1059,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+1060,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+1061,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+1062,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1063,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1064,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+1065,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1066,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+1067,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+1068,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+1069,Water is essential for all living beings.,Living beings need water to survive.,1
+1070,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+1071,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1072,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1073,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1074,Climate change is a global concern.,Global warming affects all of us.,1
+1075,Water is essential for all living beings.,Living beings need water to survive.,1
+1076,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1077,Deep learning is a subset of machine learning.,DL is part of ML.,1
+1078,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+1079,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+1080,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+1081,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1082,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1083,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+1084,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1085,Climate change is a global concern.,Global warming affects all of us.,1
+1086,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1087,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1088,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1089,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1090,Climate change is a global concern.,Global warming affects all of us.,1
+1091,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+1092,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+1093,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1094,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+1095,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1096,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1097,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+1098,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1099,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+1100,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1101,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1102,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+1103,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+1104,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1105,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+1106,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+1107,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1108,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1109,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+1110,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1111,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+1112,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+1113,Deep learning is a subset of machine learning.,DL is part of ML.,1
+1114,Climate change is a global concern.,Global warming affects all of us.,1
+1115,Climate change is a global concern.,Global warming affects all of us.,1
+1116,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+1117,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+1118,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1119,Deep learning is a subset of machine learning.,DL is part of ML.,1
+1120,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+1121,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1122,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+1123,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+1124,Water is essential for all living beings.,Living beings need water to survive.,1
+1125,Climate change is a global concern.,Global warming affects all of us.,1
+1126,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1127,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1128,Deep learning is a subset of machine learning.,DL is part of ML.,1
+1129,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+1130,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+1131,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1132,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1133,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+1134,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+1135,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+1136,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+1137,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1138,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+1139,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+1140,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+1141,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+1142,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1143,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1144,Water is essential for all living beings.,Living beings need water to survive.,1
+1145,Artificial intelligence is transforming the world.,AI is transforming industries.,1
+1146,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+1147,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1148,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1149,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1150,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1151,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+1152,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+1153,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+1154,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1155,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1156,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+1157,The Internet of Things connects everyday devices.,IoT allows smart devices to communicate.,1
+1158,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+1159,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1160,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1161,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+1162,Climate change is a global concern.,Global warming affects all of us.,1
+1163,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1164,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1165,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1166,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+1167,Deep learning is a subset of machine learning.,DL is part of ML.,1
+1168,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
+1169,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1170,Plagiarism is an unethical act in academics.,This sentence shares no similarity with the original.,0
+1171,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1172,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1173,Data privacy must be protected in digital systems.,Digital systems must ensure data privacy.,1
+1174,Water is essential for all living beings.,Living beings need water to survive.,1
+1175,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+1176,Deep learning is a subset of machine learning.,This sentence shares no similarity with the original.,0
+1177,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+1178,Climate change is a global concern.,Global warming affects all of us.,1
+1179,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+1180,Climate change is a global concern.,This sentence shares no similarity with the original.,0
+1181,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+1182,Artificial intelligence is transforming the world.,This sentence shares no similarity with the original.,0
+1183,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1184,The Internet of Things connects everyday devices.,This sentence shares no similarity with the original.,0
+1185,Deep learning is a subset of machine learning.,DL is part of ML.,1
+1186,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1187,Water is essential for all living beings.,Living beings need water to survive.,1
+1188,Cybersecurity threats are on the rise.,Online threats are increasing.,1
+1189,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1190,Water is essential for all living beings.,This sentence shares no similarity with the original.,0
+1191,Deep learning is a subset of machine learning.,DL is part of ML.,1
+1192,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1193,Data privacy must be protected in digital systems.,This sentence shares no similarity with the original.,0
+1194,Climate change is a global concern.,Global warming affects all of us.,1
+1195,Education empowers individuals and builds nations.,Knowledge builds strong communities.,1
+1196,Plagiarism is an unethical act in academics.,Copying content without citation is unethical.,1
+1197,Machine learning enables systems to learn patterns.,This sentence shares no similarity with the original.,0
+1198,Education empowers individuals and builds nations.,This sentence shares no similarity with the original.,0
+1199,Cybersecurity threats are on the rise.,This sentence shares no similarity with the original.,0
+1200,Machine learning enables systems to learn patterns.,Systems can learn with ML.,1
